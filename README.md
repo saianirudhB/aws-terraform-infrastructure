@@ -58,4 +58,4 @@ Applying this creates AWS resources that cost money. The NAT gateway costs the m
 MIT
 
 Saianirudh Boorla
-[LinkedIn](https://www.linkedin.com/in/sai-anirudh-boorla/)
+[LinkedIn](https://www.linkedin.com/in/sai-anirudh-boorla-17a110142/)
